@@ -59,5 +59,12 @@ The code in this repository is listed under the [MIT License](LICENSE).
 The model checkpoints are released by LAION and not covered by this license, and ImageNet-1K is subject to its own terms of use.
 
 ### Bibtex
-<!-- ```bibtex
-``` -->
+```bibtex
+@misc{stoica2026predicting,
+      title={Predicting Final Model Behavior with Function Coordinates is Feasible}, 
+      author={George Stoica and Yashas Samaga and Ali Farhadi and Ranjay Krishna and Judy Hoffman},
+      year={2026},
+      archivePrefix={arXiv},
+      url={https://arxiv.org/abs/2612.07984}, 
+}
+```
